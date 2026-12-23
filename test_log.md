@@ -67,3 +67,12 @@ These exclude end-of-speech detection, transcription and network time, so the wa
 | Lapsed policy (Mohan) | | |
 | Another holder's claim (Kavita asks CLM-5003) | | |
 | Wrong date of birth twice | | |
+
+## Caller-run web calls, 23 December 2026 (12:16 to 12:23) and fixes
+
+| Call | What happened | Change made after it |
+|---|---|---|
+| New claim (Suresh) | Verified, read status of CLM-5003, caught a future date, filed CLM-5787 after "yes". "Yesterday" was read back as 21 December instead of 22 | Prompt: date rule. Text chat afterwards read back 22 December |
+| Status and ownership (Kavita) | Second date of birth verified, refused CLM-5003, Hindi and English switching worked but was announced | Switch lines shortened to "Sure." and "जी।" |
+| Lapsed policy (Mohan) | Did not file. A Hindi question the caller never said was transcribed and switched the language | Noise cancellation on; prompt asks to repeat unclear speech. Not yet re-tested by voice |
+| Injury and dispute | Referral line with both reasons was spoken; the call stayed open until the caller disconnected | Silence hang-up 15 s to 8 s. Not yet re-tested by voice |
