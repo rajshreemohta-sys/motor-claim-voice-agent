@@ -29,7 +29,7 @@ Not end-to-end: speech detection, transcription and network are excluded. Tool c
 
 - List rate: $0.06 per minute. Billed in 30-second pulses on the platform fee.
 - Measured: $0.083 for 1m 7s; $0.138 for 2m 5s (about $0.07 per minute).
-- A 3-minute call is therefore about $0.20.
+- A 3-minute call is therefore about $0.20; web calls are capped at 5 minutes.
 
 ## Business case (assumptions, not measured)
 
@@ -40,6 +40,6 @@ Not end-to-end: speech detection, transcription and network are excluded. Tool c
 ## Status and limits
 
 - 17 scenarios run in text chat on an earlier prompt version: none finally failed, two fixed after failing, one partial, slow tool untested. See the test log.
-- Voice: verification, claim status and language switching seen with synthetic speech. Referral with disconnect and claim filing are not yet proven by voice.
+- Own web calls, 23 December: verification, claim status, ownership refusal, future-date catch, claim filing (CLM-5787) and English/Hindi switching all seen by voice. Defects found: "yesterday" filed one day early (prompt fixed), a Hindi question heard that nobody said, and calls not closing by themselves after a referral (silence hang-up now 5 s). These fixes are not yet proven by voice.
 - Speech recognition clipped some words in tests.
 - A real launch would need live transfer or a ticket to a person, and checks enforced server-side.
