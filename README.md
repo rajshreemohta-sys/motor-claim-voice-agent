@@ -1,6 +1,6 @@
 # Acko motor claims voice agent (student prototype)
 
-A voice agent built in Bolna Agent Studio that verifies a motor policy, files a claim or reads a claim status, in English or Hindi. Built for a course assignment. Not an Acko service; mock data only.
+A voice agent built in Bolna Agent Studio that verifies a motor policy, files a claim or reads a claim status, in English or Hindi. This is Rajshree Mohta's prototype build. Not an Acko service; mock data only.
 
 - **Call it:** https://mrs-motor-claim-voice-demo.vercel.app (3 minutes a call, 1 at a time, 10 a day)
 - **Agent ID:** `c3a7a58f-2d53-4af6-8bdc-ae198a76e7c1`
